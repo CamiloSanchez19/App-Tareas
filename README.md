@@ -1,43 +1,62 @@
-🗂️ App de Tareas - React
-📋 Descripción
+# App de Tareas
 
-Esta aplicación permite registrar y organizar tareas según su estado: Revisión, Desarrollo y Terminado.
-El usuario puede agregar nuevas tareas y moverlas entre columnas mediante la función de arrastrar y soltar (drag and drop).
+Aplicacion web desarrollada con React y Vite para gestionar tareas en un tablero por estados. El flujo principal se basa en registrar tareas y moverlas entre columnas mediante arrastrar y soltar.
 
-⚙️ Funcionalidades principales
+## Objetivo
 
-Agregar una nueva tarea.
+Ofrecer una interfaz clara, moderna y eficiente para organizar trabajo en tres etapas:
 
-Mostrar las tareas según su estado.
+- Revision
+- Desarrollo
+- Terminado
 
-Cambiar tareas de estado arrastrándolas entre columnas.
+## Caracteristicas
 
-Interfaz visual clara con colores para cada estado.
+- Registro rapido de tareas desde un formulario principal.
+- Clasificacion visual por estados con columnas independientes.
+- Cambio de estado por interaccion drag and drop.
+- Conteo de tareas por estado en tiempo real.
+- Interfaz responsive para escritorio, tablet y movil.
 
-💻 Tecnologías utilizadas
+## Stack Tecnologico
 
-React + Vite
+- React 19
+- Vite 7
+- JavaScript (ES Modules)
+- CSS moderno con variables, gradientes y animaciones suaves
 
-JavaScript (ES6+)
+## Estructura del Proyecto
 
-HTML5 / CSS3
+```text
+.
+├─ public/
+├─ src/
+│  ├─ assets/
+│  ├─ components/
+│  │  └─ EstadoTareas.jsx
+│  ├─ App.css
+│  ├─ App.jsx
+│  ├─ index.css
+│  └─ main.jsx
+├─ eslint.config.js
+├─ index.html
+├─ package.json
+└─ vite.config.js
+```
 
-Hooks (useState, etc.)
+## Flujo de Uso
 
-🎨 Estilo
+1. Escribir el nombre de una tarea en el campo principal.
+2. Registrar la tarea para ubicarla inicialmente en Revision.
+3. Arrastrar la tarjeta hacia Desarrollo o Terminado segun avance.
 
-Fondo gris claro elegante.
+## Criterios de Diseno
 
-Colores distintivos para cada columna:
+- Jerarquia visual definida para facilitar lectura del tablero.
+- Estetica limpia con contraste controlado y elementos de profundidad.
+- Microinteracciones discretas para reforzar acciones del usuario.
+- Codigo organizado y comentado en los puntos de logica clave.
 
-🔴 Rojo: Revisión
+## Autor
 
-🔵 Azul: Desarrollo
-
-🟢 Verde: Terminado
-
-Diseño limpio, moderno y adaptable.
-
-👤 Autor
-
-Desarrollado por Camilo Sánchez como práctica para aprender React y manejo de estados.
+Camilo Sanchez
